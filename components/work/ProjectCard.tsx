@@ -22,7 +22,7 @@ export function ProjectCard({ project }: { project: Project }) {
         <div className="flex items-start justify-between gap-6 p-6 sm:p-8">
           <div>
             <p className="font-mono text-[11px] tracking-[0.16em] text-faint uppercase">
-              Selected work / {project.index}
+              {project.kind}
             </p>
             <h2 className="mt-3 text-3xl font-medium tracking-[-0.03em] text-ink">{project.title}</h2>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-muted">{project.subtitle}</p>
