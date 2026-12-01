@@ -8,7 +8,7 @@ export type ProjectImage = {
 
 export type Project = {
   slug: string;
-  index: string;
+  kind: string;
   title: string;
   subtitle: string;
   summary: string;
@@ -24,7 +24,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "lattice-log",
-    index: "001",
+    kind: "Software",
     title: "Lattice Log",
     subtitle:
       "Greenhouse inventory software built around the way nurseries actually work.",
@@ -63,7 +63,7 @@ export const projects: Project[] = [
   },
   {
     slug: "taylor-barry",
-    index: "002",
+    kind: "Website",
     title: "Taylor Barry",
     subtitle:
       "A teaching portfolio that shows principals what a first grade classroom looks like in practice.",

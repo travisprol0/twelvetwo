@@ -13,7 +13,7 @@ export function FlagshipStudy() {
       <Container>
         <Reveal>
           <p className="font-mono text-[11px] tracking-[0.18em] text-faint uppercase">
-            Selected work / {project.index}
+            {project.kind}
           </p>
           <h2
             id="flagship-heading"
